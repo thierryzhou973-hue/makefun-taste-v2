@@ -15,6 +15,7 @@ ENTRY = DISH + " because " + TRICK + " and " + FINISH
 
 def write_entry():
     """Write the recipe line to entry.txt in the output folder."""
+    assert "schmaltz" in ENTRY, "the trick must stay specific"
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
     path = os.path.join(out, "entry.txt")
